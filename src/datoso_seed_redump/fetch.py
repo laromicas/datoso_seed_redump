@@ -11,10 +11,12 @@ from pathlib import Path
 from dateutil import tz
 from datoso.configuration import config
 from datoso.configuration.folder_helper import Folders
-from datoso.helpers import Bcolors
+from datoso.errors import SeedFetchError
 from datoso.helpers.download import DownloadProgress, downloader
 
 from datoso_seed_redump import __prefix__
+
+logger = logging.getLogger(__name__)
 
 # OLD_MAIN_URL = 'http://redump.org'
 # OLD_DOWNLOAD_URL = 'http://redump.org/downloads/'
@@ -73,20 +75,22 @@ def download_dats(folder_helper: Folders) -> None:
                 zip_ref.extractall(folder_helper.dats / folder)
             Path.unlink(local_filename)
 
-    print('Downloading Redump HTML')
+    logger.info('Downloading Redump HTML')
     try:
         red = urllib.request.urlopen(DOWNLOAD_URL)  # noqa: S310
-    except Exception:
-        logging.exception('Error downloading %s', DOWNLOAD_URL)
-        print(f'{Bcolors.ERROR}Error downloading {DOWNLOAD_URL}. Skipping redump.{Bcolors.ENDC}')
-        return
+    except OSError as exc:
+        msg = f'Could not reach {DOWNLOAD_URL}: {exc}'
+        raise SeedFetchError(msg) from exc
     redumphtml = red.read()
 
-    print('Parsing Redump HTML')
+    logger.info('Parsing Redump HTML')
     parser = MyHTMLParser()
     parser.feed(str(redumphtml))
+    if not parser.dats:
+        msg = f'No DAT links found on {DOWNLOAD_URL}; the page layout may have changed'
+        raise SeedFetchError(msg)
 
-    print('Downloading new dats')
+    logger.info('Downloading new dats')
     total_dats = len(parser.dats)
 
     workers = int(config.get('DOWNLOAD', 'Workers', fallback=10))
@@ -98,7 +102,7 @@ def download_dats(folder_helper: Folders) -> None:
         for future in futures:
             future.result()
 
-    print('Zipping files for backup')
+    logger.info('Zipping files for backup')
     backup_daily_name = f'redump-{datetime.now(tz.tzlocal()).strftime("%Y-%m-%d")}.zip'
     with zipfile.ZipFile(folder_helper.backup / backup_daily_name, 'w') as zip_ref:
         for root, _, files in os.walk(folder_helper.dats):
