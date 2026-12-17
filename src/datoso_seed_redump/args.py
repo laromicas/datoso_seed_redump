@@ -1,20 +1,12 @@
 """Argument parser for Redump seed."""
-from argparse import ArgumentParser, Namespace
-
+from datoso.commands.options import SeedOption
 from datoso.configuration import config
 
+OPTIONS = [
+    SeedOption('-dl', '--downloader', choices=['wget', 'curl', 'aria2c', 'urllib'], config='DownloadUtility',
+               help='Select downloader utility'),
+]
 
-def seed_args(parser: ArgumentParser) -> ArgumentParser:
-    """Add seed arguments to the parser."""
-    headless = parser.add_mutually_exclusive_group()
-    headless.add_argument('-dl', '--downloader', help='Select downloader utility',
-                          choices=['wget', 'curl', 'aria2c', 'urllib'], default=None)
-    return parser
-
-def post_parser(args: Namespace) -> None:
-    """Post parser actions."""
-    if getattr(args, 'downloader', None) is not None:
-        config.set('REDUMP', 'DownloadUtility', args.downloader)
 
 def init_config() -> None:
     """Initialize the configuration."""
