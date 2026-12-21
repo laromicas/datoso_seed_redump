@@ -70,7 +70,7 @@ def download_dats(folder_helper: Folders) -> None:
         download_utility = config.get('REDUMP', 'DownloadUtility', fallback='wget')
         local_filename = downloader(url=href, destination=folder_helper.dats / folder,
                                     filename_from_headers=True, downloader=download_utility, progress=progress)
-        if folder in ['datfile']:
+        if local_filename and folder in ['datfile']:  # None: the download failed (logged by core)
             with zipfile.ZipFile(local_filename, 'r') as zip_ref:
                 zip_ref.extractall(folder_helper.dats / folder)
             Path.unlink(local_filename)
