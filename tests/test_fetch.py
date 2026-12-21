@@ -46,3 +46,23 @@ def test_dat_links_are_downloaded(monkeypatch, folders):
     fetch.download_dats(folders)
     assert downloaded == [('https://redump.info/cues/psx/', folders.dats / 'cues')]
     assert len(list(folders.backup.glob('redump-*.zip'))) == 1
+
+
+
+def test_a_failed_datfile_download_does_not_stop_the_others(monkeypatch, folders):
+    """Core's downloader returns None for a failed file; the other downloads are kept (and processed)."""
+    (folders.dats / 'datfile').mkdir()
+    monkeypatch.setattr(fetch.urllib.request, 'urlopen',
+                        page('<a href="/datfile/psx/serial,version">PSX</a><a href="/cues/psx/">PSX cues</a>'))
+    requested = []
+
+    def fake_downloader(url, destination, **kwargs):
+        requested.append(url)
+        if 'datfile' in url:
+            return None
+        (destination / 'psx.zip').write_bytes(b'')
+        return destination / 'psx.zip'
+    monkeypatch.setattr(fetch, 'downloader', fake_downloader)
+    fetch.download_dats(folders)
+    assert sorted(requested) == ['https://redump.info/cues/psx/', 'https://redump.info/datfile/psx/serial,version']
+    assert (folders.dats / 'cues' / 'psx.zip').exists()
