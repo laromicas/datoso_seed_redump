@@ -1,5 +1,5 @@
 """""Actions for the Redump seed."""
-from datoso_seed_redump.dats import RedumpBiosDat, RedumpDat
+from datoso_seed_redump.dats import RedumpDat, bios_dat_factory
 
 # ruff: noqa: ERA001
 
@@ -7,7 +7,7 @@ actions = {
     '{dat_origin}/bios': [
         {
             'action': 'LoadDatFile',
-            '_class': RedumpBiosDat,
+            '_factory': bios_dat_factory,
         },
         {
             'action': 'DeleteOld',
