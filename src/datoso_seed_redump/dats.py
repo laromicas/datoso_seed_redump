@@ -68,7 +68,7 @@ BIOS_KINDS = ('BIOS Images', 'BIOS Datfile')  # the last part of a BIOS DAT name
 
 
 class RedumpBiosNaming:
-    """Naming of the BIOS DATs: ``<company> - <system> - BIOS Images`` → ``PREFIXES[BIOS Images]/<company>/<system>``."""
+    """Name the BIOS DATs: ``<company> - <system> - BIOS Images`` → ``PREFIXES[BIOS Images]/<company>/<system>``."""
 
     system_type: str = 'BIOS'
     seed: str = 'redump'
