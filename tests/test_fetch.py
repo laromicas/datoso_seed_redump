@@ -66,3 +66,33 @@ def test_a_failed_datfile_download_does_not_stop_the_others(monkeypatch, folders
     fetch.download_dats(folders)
     assert sorted(requested) == ['https://redump.info/cues/psx/', 'https://redump.info/datfile/psx/serial,version']
     assert (folders.dats / 'cues' / 'psx.zip').exists()
+
+
+def links(html: str) -> dict:
+    parser = fetch.MyHTMLParser()
+    parser.feed(html)
+    parser.resolve_datfiles()
+    return parser.dats or {}
+
+
+PLAIN = '<a href="/datfile/psx">PSX</a><a href="/datfile/ps2">PS2</a>'
+BOTH = '<a href="/datfile/psx">PSX</a><a href="/datfile/psx/serial,version">PSX serial</a>'
+
+
+def test_plain_datfile_links_are_used_when_there_is_no_serial_version_link():
+    """redump.info dropped the serial,version links (2026-10): the plain ones must still be downloaded."""
+    assert links(PLAIN) == {'https://redump.info/datfile/psx': 'datfile', 'https://redump.info/datfile/ps2': 'datfile'}
+
+
+@pytest.mark.parametrize(('serial', 'expected'), [
+    ('true', 'https://redump.info/datfile/psx/serial,version'),
+    ('false', 'https://redump.info/datfile/psx'),
+])
+def test_serial_version_setting_picks_one_link_per_system(monkeypatch, serial, expected):
+    monkeypatch.setattr(fetch.config, 'getboolean', lambda section, option, fallback=None: serial == 'true')
+    assert links(BOTH) == {expected: 'datfile'}
+
+
+def test_bios_links_are_collected():
+    assert links('<a href="/bios/PSX">PSX BIOS</a><a href="/cues/psx">cues</a>') == {
+        'https://redump.info/bios/PSX': 'bios', 'https://redump.info/cues/psx': 'cues'}
