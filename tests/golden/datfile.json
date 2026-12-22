@@ -1,0 +1,2388 @@
+{
+ "source": "datfile",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "3DO Interactive Multiplayer - Datfile (669) (2026-11-25 23-19-10).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "3DO Interactive Multiplayer",
+    "description": "3DO Interactive Multiplayer - Datfile (669) (2026-11-25 23-19-10)",
+    "version": "2026-11-25 23-19-10",
+    "date": "2026-11-25 23-19-10",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "3DO Interactive Multiplayer",
+   "seed": "redump",
+   "date": "2026-11-25 23-19-10",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Panasonic/3DO Interactive Multiplayer/Discs",
+    "target": "Consoles/Panasonic/3DO Interactive Multiplayer/Discs/3DO Interactive Multiplayer - Datfile (669) (2026-11-25 23-19-10).dat"
+   }
+  },
+  {
+   "file": "Acorn - Archimedes & Risc PC - Datfile (79) (2026-11-15 13-52-22).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Acorn - Archimedes & Risc PC",
+    "description": "Acorn - Archimedes & Risc PC - Datfile (79) (2026-11-15 13-52-22)",
+    "version": "2026-11-15 13-52-22",
+    "date": "2026-11-15 13-52-22",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Acorn - Archimedes & Risc PC",
+   "seed": "redump",
+   "date": "2026-11-15 13-52-22",
+   "version": null,
+   "expected": {
+    "path": "Computer/Acorn/Archimedes & Risc PC/Discs",
+    "target": "Computer/Acorn/Archimedes & Risc PC/Discs/Acorn - Archimedes & Risc PC - Datfile (79) (2026-11-15 13-52-22).dat"
+   }
+  },
+  {
+   "file": "Apple - Macintosh - Datfile (1556) (2026-12-21 11-45-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Apple - Macintosh",
+    "description": "Apple - Macintosh - Datfile (1556) (2026-12-21 11-45-38)",
+    "version": "2026-12-21 11-45-38",
+    "date": "2026-12-21 11-45-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Apple - Macintosh",
+   "seed": "redump",
+   "date": "2026-12-21 11-45-38",
+   "version": null,
+   "expected": {
+    "path": "Computer/Apple/Macintosh/Discs",
+    "target": "Computer/Apple/Macintosh/Discs/Apple - Macintosh - Datfile (1556) (2026-12-21 11-45-38).dat"
+   }
+  },
+  {
+   "file": "Apple - Pippin - Datfile (34) (2026-11-26 14-51-46).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Apple - Pippin",
+    "description": "Apple - Pippin - Datfile (34) (2026-11-26 14-51-46)",
+    "version": "2026-11-26 14-51-46",
+    "date": "2026-11-26 14-51-46",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Apple - Pippin",
+   "seed": "redump",
+   "date": "2026-11-26 14-51-46",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Apple-Bandai/Pippin/Discs",
+    "target": "Consoles/Apple-Bandai/Pippin/Discs/Apple - Pippin - Datfile (34) (2026-11-26 14-51-46).dat"
+   }
+  },
+  {
+   "file": "Arcade - American Laser Games - 3DO-based Arcade - Datfile (4) (2026-10-23 10-16-23).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - American Laser Games - 3DO-based Arcade",
+    "description": "Arcade - American Laser Games - 3DO-based Arcade - Datfile (4) (2026-10-23 10-16-23)",
+    "version": "2026-10-23 10-16-23",
+    "date": "2026-10-23 10-16-23",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - American Laser Games - 3DO-based Arcade",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-23",
+   "version": null,
+   "expected": {
+    "path": "Arcade/American Laser Games/3DO-based Arcade/Discs",
+    "target": "Arcade/American Laser Games/3DO-based Arcade/Discs/Arcade - American Laser Games - 3DO-based Arcade - Datfile (4) (2026-10-23 10-16-23).dat"
+   }
+  },
+  {
+   "file": "Arcade - Capcom - Play System III - Datfile (3) (2026-10-23 10-16-42).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Capcom - Play System III",
+    "description": "Arcade - Capcom - Play System III - Datfile (3) (2026-10-23 10-16-42)",
+    "version": "2026-10-23 10-16-42",
+    "date": "2026-10-23 10-16-42",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Capcom - Play System III",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-42",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Capcom/Play System III",
+    "target": "Arcade/Capcom/Play System III/Arcade - Capcom - Play System III - Datfile (3) (2026-10-23 10-16-42).dat"
+   }
+  },
+  {
+   "file": "Arcade - Funworld - Photo Play - Datfile (17) (2026-10-23 10-16-49).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Funworld - Photo Play",
+    "description": "Arcade - Funworld - Photo Play - Datfile (17) (2026-10-23 10-16-49)",
+    "version": "2026-10-23 10-16-49",
+    "date": "2026-10-23 10-16-49",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Funworld - Photo Play",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-49",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Funworld/Photo Play",
+    "target": "Arcade/Funworld/Photo Play/Arcade - Funworld - Photo Play - Datfile (17) (2026-10-23 10-16-49).dat"
+   }
+  },
+  {
+   "file": "Arcade - Incredible Technologies - Eagle - Datfile (7) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Incredible Technologies - Eagle",
+    "description": "Arcade - Incredible Technologies - Eagle - Datfile (7) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Incredible Technologies - Eagle",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Incredible Technologies/Eagle",
+    "target": "Arcade/Incredible Technologies/Eagle/Arcade - Incredible Technologies - Eagle - Datfile (7) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - FireBeat - Datfile (10) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Konami - FireBeat",
+    "description": "Arcade - Konami - FireBeat - Datfile (10) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Konami - FireBeat",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Konami/FireBeat",
+    "target": "Arcade/Konami/FireBeat/Arcade - Konami - FireBeat - Datfile (10) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - M2 - Datfile (10) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Konami - M2",
+    "description": "Arcade - Konami - M2 - Datfile (10) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Konami - M2",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Konami/M2",
+    "target": "Arcade/Konami/M2/Arcade - Konami - M2 - Datfile (10) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - Python 2 - Datfile (4) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Konami - Python 2",
+    "description": "Arcade - Konami - Python 2 - Datfile (4) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Konami - Python 2",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Konami/Python 2",
+    "target": "Arcade/Konami/Python 2/Arcade - Konami - Python 2 - Datfile (4) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - System 573 - Datfile (44) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Konami - System 573",
+    "description": "Arcade - Konami - System 573 - Datfile (44) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Konami - System 573",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Konami/System 573",
+    "target": "Arcade/Konami/System 573/Arcade - Konami - System 573 - Datfile (44) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - System GV - Datfile (3) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Konami - System GV",
+    "description": "Arcade - Konami - System GV - Datfile (3) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Konami - System GV",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Konami/System GV",
+    "target": "Arcade/Konami/System GV/Arcade - Konami - System GV - Datfile (3) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - e-Amusement - Datfile (49) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Konami - e-Amusement",
+    "description": "Arcade - Konami - e-Amusement - Datfile (49) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Konami - e-Amusement",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Konami/e-Amusement",
+    "target": "Arcade/Konami/e-Amusement/Arcade - Konami - e-Amusement - Datfile (49) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Merit Industries - Megatouch ION - Datfile (2) (2026-10-23 10-16-54).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Merit Industries - Megatouch ION",
+    "description": "Arcade - Merit Industries - Megatouch ION - Datfile (2) (2026-10-23 10-16-54)",
+    "version": "2026-10-23 10-16-54",
+    "date": "2026-10-23 10-16-54",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Merit Industries - Megatouch ION",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-54",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Merit Industries/Megatouch ION",
+    "target": "Arcade/Merit Industries/Megatouch ION/Arcade - Merit Industries - Megatouch ION - Datfile (2) (2026-10-23 10-16-54).dat"
+   }
+  },
+  {
+   "file": "Arcade - Namco - Sega - Nintendo - Triforce - Datfile (22) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Namco - Sega - Nintendo - Triforce",
+    "description": "Arcade - Namco - Sega - Nintendo - Triforce - Datfile (22) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Namco - Sega - Nintendo - Triforce",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Namco-Sega-Nintendo/Triforce",
+    "target": "Arcade/Namco-Sega-Nintendo/Triforce/Arcade - Namco - Sega - Nintendo - Triforce - Datfile (22) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "Arcade - Namco - System 12 - Datfile (1) (2026-10-23 10-16-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Namco - System 12",
+    "description": "Arcade - Namco - System 12 - Datfile (1) (2026-10-23 10-16-55)",
+    "version": "2026-10-23 10-16-55",
+    "date": "2026-10-23 10-16-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Namco - System 12",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-55",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Namco/System 12",
+    "target": "Arcade/Namco/System 12/Arcade - Namco - System 12 - Datfile (1) (2026-10-23 10-16-55).dat"
+   }
+  },
+  {
+   "file": "Arcade - Namco - System 22 - Datfile (1) (2026-10-23 10-16-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Namco - System 22",
+    "description": "Arcade - Namco - System 22 - Datfile (1) (2026-10-23 10-16-55)",
+    "version": "2026-10-23 10-16-55",
+    "date": "2026-10-23 10-16-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Namco - System 22",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-55",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Namco/System 22",
+    "target": "Arcade/Namco/System 22/Arcade - Namco - System 22 - Datfile (1) (2026-10-23 10-16-55).dat"
+   }
+  },
+  {
+   "file": "Arcade - Namco - System 246 - Datfile (11) (2026-10-23 10-16-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Namco - System 246",
+    "description": "Arcade - Namco - System 246 - Datfile (11) (2026-10-23 10-16-55)",
+    "version": "2026-10-23 10-16-55",
+    "date": "2026-10-23 10-16-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Namco - System 246",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-55",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Namco/System 246",
+    "target": "Arcade/Namco/System 246/Arcade - Namco - System 246 - Datfile (11) (2026-10-23 10-16-55).dat"
+   }
+  },
+  {
+   "file": "Arcade - Namco - System 256 - Datfile (5) (2026-10-23 10-16-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Namco - System 256",
+    "description": "Arcade - Namco - System 256 - Datfile (5) (2026-10-23 10-16-55)",
+    "version": "2026-10-23 10-16-55",
+    "date": "2026-10-23 10-16-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Namco - System 256",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-55",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Namco/System 256",
+    "target": "Arcade/Namco/System 256/Arcade - Namco - System 256 - Datfile (5) (2026-10-23 10-16-55).dat"
+   }
+  },
+  {
+   "file": "Arcade - New Jatre - CD-i based Arcade - Datfile (5) (2026-10-23 10-16-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - New Jatre - CD-i based Arcade",
+    "description": "Arcade - New Jatre - CD-i based Arcade - Datfile (5) (2026-10-23 10-16-55)",
+    "version": "2026-10-23 10-16-55",
+    "date": "2026-10-23 10-16-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - New Jatre - CD-i based Arcade",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-55",
+   "version": null,
+   "expected": {
+    "path": "Arcade/New Jatre/CD-i based Arcade",
+    "target": "Arcade/New Jatre/CD-i based Arcade/Arcade - New Jatre - CD-i based Arcade - Datfile (5) (2026-10-23 10-16-55).dat"
+   }
+  },
+  {
+   "file": "Arcade - PC-based Arcade - Datfile (21) (2026-10-23 10-18-16).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - PC-based Arcade",
+    "description": "Arcade - PC-based Arcade - Datfile (21) (2026-10-23 10-18-16)",
+    "version": "2026-10-23 10-18-16",
+    "date": "2026-10-23 10-18-16",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - PC-based Arcade",
+   "seed": "redump",
+   "date": "2026-10-23 10-18-16",
+   "version": null,
+   "expected": {
+    "path": "Arcade/PC-based Arcade",
+    "target": "Arcade/PC-based Arcade/Arcade - PC-based Arcade - Datfile (21) (2026-10-23 10-18-16).dat"
+   }
+  },
+  {
+   "file": "Arcade - Purikura - Datfile (19) (2026-11-22 20-08-54).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Purikura",
+    "description": "Arcade - Purikura - Datfile (19) (2026-11-22 20-08-54)",
+    "version": "2026-11-22 20-08-54",
+    "date": "2026-11-22 20-08-54",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Purikura",
+   "seed": "redump",
+   "date": "2026-11-22 20-08-54",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Purikura",
+    "target": "Arcade/Purikura/Arcade - Purikura - Datfile (19) (2026-11-22 20-08-54).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - ALLS - Datfile (34) (2026-11-01 15-58-06).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - ALLS",
+    "description": "Arcade - Sega - ALLS - Datfile (34) (2026-11-01 15-58-06)",
+    "version": "2026-11-01 15-58-06",
+    "date": "2026-11-01 15-58-06",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - ALLS",
+   "seed": "redump",
+   "date": "2026-11-01 15-58-06",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Alls",
+    "target": "Arcade/Sega/Alls/Arcade - Sega - ALLS - Datfile (34) (2026-11-01 15-58-06).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Chihiro - Datfile (19) (2026-10-23 10-16-41).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Chihiro",
+    "description": "Arcade - Sega - Chihiro - Datfile (19) (2026-10-23 10-16-41)",
+    "version": "2026-10-23 10-16-41",
+    "date": "2026-10-23 10-16-41",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Chihiro",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-41",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Chihiro",
+    "target": "Arcade/Sega/Chihiro/Arcade - Sega - Chihiro - Datfile (19) (2026-10-23 10-16-41).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Chihiro Satellite Terminal PC - Datfile (1) (2026-10-23 10-16-42).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Chihiro Satellite Terminal PC",
+    "description": "Arcade - Sega - Chihiro Satellite Terminal PC - Datfile (1) (2026-10-23 10-16-42)",
+    "version": "2026-10-23 10-16-42",
+    "date": "2026-10-23 10-16-42",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Chihiro Satellite Terminal PC",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-42",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Chihiro Satellite Terminal PC",
+    "target": "Arcade/Sega/Chihiro Satellite Terminal PC/Arcade - Sega - Chihiro Satellite Terminal PC - Datfile (1) (2026-10-23 10-16-42).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Lindbergh - Datfile (71) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Lindbergh",
+    "description": "Arcade - Sega - Lindbergh - Datfile (71) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Lindbergh",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Lindbergh/Discs",
+    "target": "Arcade/Sega/Lindbergh/Discs/Arcade - Sega - Lindbergh - Datfile (71) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Lindbergh Satellite Terminal PC - Datfile (5) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Lindbergh Satellite Terminal PC",
+    "description": "Arcade - Sega - Lindbergh Satellite Terminal PC - Datfile (5) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Lindbergh Satellite Terminal PC",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Lindbergh Satellite Terminal PC",
+    "target": "Arcade/Sega/Lindbergh Satellite Terminal PC/Arcade - Sega - Lindbergh Satellite Terminal PC - Datfile (5) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Naomi - Datfile (63) (2026-12-18 21-06-52).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Naomi",
+    "description": "Arcade - Sega - Naomi - Datfile (63) (2026-12-18 21-06-52)",
+    "version": "2026-12-18 21-06-52",
+    "date": "2026-12-18 21-06-52",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Naomi",
+   "seed": "redump",
+   "date": "2026-12-18 21-06-52",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Naomi",
+    "target": "Arcade/Sega/Naomi/Arcade - Sega - Naomi - Datfile (63) (2026-12-18 21-06-52).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Naomi 2 - Datfile (14) (2026-12-18 19-26-52).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Naomi 2",
+    "description": "Arcade - Sega - Naomi 2 - Datfile (14) (2026-12-18 19-26-52)",
+    "version": "2026-12-18 19-26-52",
+    "date": "2026-12-18 19-26-52",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Naomi 2",
+   "seed": "redump",
+   "date": "2026-12-18 19-26-52",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Naomi 2",
+    "target": "Arcade/Sega/Naomi 2/Arcade - Sega - Naomi 2 - Datfile (14) (2026-12-18 19-26-52).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Naomi Satellite Terminal PC - Datfile (6) (2026-10-23 10-16-54).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Naomi Satellite Terminal PC",
+    "description": "Arcade - Sega - Naomi Satellite Terminal PC - Datfile (6) (2026-10-23 10-16-54)",
+    "version": "2026-10-23 10-16-54",
+    "date": "2026-10-23 10-16-54",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Naomi Satellite Terminal PC",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-54",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Naomi Satellite Terminal PC",
+    "target": "Arcade/Sega/Naomi Satellite Terminal PC/Arcade - Sega - Naomi Satellite Terminal PC - Datfile (6) (2026-10-23 10-16-54).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Nu - Datfile (35) (2026-11-16 00-13-57).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Nu",
+    "description": "Arcade - Sega - Nu - Datfile (35) (2026-11-16 00-13-57)",
+    "version": "2026-11-16 00-13-57",
+    "date": "2026-11-16 00-13-57",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Nu",
+   "seed": "redump",
+   "date": "2026-11-16 00-13-57",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Nu/Discs",
+    "target": "Arcade/Sega/Nu/Discs/Arcade - Sega - Nu - Datfile (35) (2026-11-16 00-13-57).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Nu 1.1 - Datfile (11) (2026-10-23 10-16-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Nu 1.1",
+    "description": "Arcade - Sega - Nu 1.1 - Datfile (11) (2026-10-23 10-16-55)",
+    "version": "2026-10-23 10-16-55",
+    "date": "2026-10-23 10-16-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Nu 1.1",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-55",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Nu 1.1",
+    "target": "Arcade/Sega/Nu 1.1/Arcade - Sega - Nu 1.1 - Datfile (11) (2026-10-23 10-16-55).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Nu 2 - Datfile (24) (2026-11-15 19-03-57).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Nu 2",
+    "description": "Arcade - Sega - Nu 2 - Datfile (24) (2026-11-15 19-03-57)",
+    "version": "2026-11-15 19-03-57",
+    "date": "2026-11-15 19-03-57",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Nu 2",
+   "seed": "redump",
+   "date": "2026-11-15 19-03-57",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Nu 2",
+    "target": "Arcade/Sega/Nu 2/Arcade - Sega - Nu 2 - Datfile (24) (2026-11-15 19-03-57).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Nu SX - Datfile (1) (2026-10-23 10-16-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - Nu SX",
+    "description": "Arcade - Sega - Nu SX - Datfile (1) (2026-10-23 10-16-55)",
+    "version": "2026-10-23 10-16-55",
+    "date": "2026-10-23 10-16-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - Nu SX",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-55",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/Nu SX",
+    "target": "Arcade/Sega/Nu SX/Arcade - Sega - Nu SX - Datfile (1) (2026-10-23 10-16-55).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - RingEdge - Datfile (55) (2026-10-26 14-12-50).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - RingEdge",
+    "description": "Arcade - Sega - RingEdge - Datfile (55) (2026-10-26 14-12-50)",
+    "version": "2026-10-26 14-12-50",
+    "date": "2026-10-26 14-12-50",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - RingEdge",
+   "seed": "redump",
+   "date": "2026-10-26 14-12-50",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/RingEdge",
+    "target": "Arcade/Sega/RingEdge/Arcade - Sega - RingEdge - Datfile (55) (2026-10-26 14-12-50).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - RingEdge 2 - Datfile (45) (2026-11-16 00-13-57).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - RingEdge 2",
+    "description": "Arcade - Sega - RingEdge 2 - Datfile (45) (2026-11-16 00-13-57)",
+    "version": "2026-11-16 00-13-57",
+    "date": "2026-11-16 00-13-57",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - RingEdge 2",
+   "seed": "redump",
+   "date": "2026-11-16 00-13-57",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/RingEdge 2",
+    "target": "Arcade/Sega/RingEdge 2/Arcade - Sega - RingEdge 2 - Datfile (45) (2026-11-16 00-13-57).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - RingWide - Datfile (9) (2026-10-23 10-18-56).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Sega - RingWide",
+    "description": "Arcade - Sega - RingWide - Datfile (9) (2026-10-23 10-18-56)",
+    "version": "2026-10-23 10-18-56",
+    "date": "2026-10-23 10-18-56",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Sega - RingWide",
+   "seed": "redump",
+   "date": "2026-10-23 10-18-56",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Sega/RingWide/Discs",
+    "target": "Arcade/Sega/RingWide/Discs/Arcade - Sega - RingWide - Datfile (9) (2026-10-23 10-18-56).dat"
+   }
+  },
+  {
+   "file": "Arcade - Seibu - CATS E-Touch - Datfile (1) (2026-10-23 10-16-37).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - Seibu - CATS E-Touch",
+    "description": "Arcade - Seibu - CATS E-Touch - Datfile (1) (2026-10-23 10-16-37)",
+    "version": "2026-10-23 10-16-37",
+    "date": "2026-10-23 10-16-37",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - Seibu - CATS E-Touch",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-37",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Seibu/CATS E-Touch",
+    "target": "Arcade/Seibu/CATS E-Touch/Arcade - Seibu - CATS E-Touch - Datfile (1) (2026-10-23 10-16-37).dat"
+   }
+  },
+  {
+   "file": "Arcade - TAB-Austria - Quizard - Datfile (10) (2026-10-23 10-18-56).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Arcade - TAB-Austria - Quizard",
+    "description": "Arcade - TAB-Austria - Quizard - Datfile (10) (2026-10-23 10-18-56)",
+    "version": "2026-10-23 10-18-56",
+    "date": "2026-10-23 10-18-56",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Arcade - TAB-Austria - Quizard",
+   "seed": "redump",
+   "date": "2026-10-23 10-18-56",
+   "version": null,
+   "expected": {
+    "path": "Arcade/TAB-Austria/Quizard",
+    "target": "Arcade/TAB-Austria/Quizard/Arcade - TAB-Austria - Quizard - Datfile (10) (2026-10-23 10-18-56).dat"
+   }
+  },
+  {
+   "file": "Atari - Jaguar CD Interactive Multimedia System - Datfile (40) (2026-10-23 10-16-24).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Atari - Jaguar CD Interactive Multimedia System",
+    "description": "Atari - Jaguar CD Interactive Multimedia System - Datfile (40) (2026-10-23 10-16-24)",
+    "version": "2026-10-23 10-16-24",
+    "date": "2026-10-23 10-16-24",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Atari - Jaguar CD Interactive Multimedia System",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-24",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Jaguar CD/Discs",
+    "target": "Consoles/Atari/Jaguar CD/Discs/Atari - Jaguar CD Interactive Multimedia System - Datfile (40) (2026-10-23 10-16-24).dat"
+   }
+  },
+  {
+   "file": "Atari - ST series - Datfile (4) (2026-10-28 16-38-24).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Atari - ST series",
+    "description": "Atari - ST series - Datfile (4) (2026-10-28 16-38-24)",
+    "version": "2026-10-28 16-38-24",
+    "date": "2026-10-28 16-38-24",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Atari - ST series",
+   "seed": "redump",
+   "date": "2026-10-28 16-38-24",
+   "version": null,
+   "expected": {
+    "path": "Computer/Atari/ST/Discs",
+    "target": "Computer/Atari/ST/Discs/Atari - ST series - Datfile (4) (2026-10-28 16-38-24).dat"
+   }
+  },
+  {
+   "file": "Audio CD - Datfile (7811) (2026-12-21 18-35-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Audio CD",
+    "description": "Audio CD - Datfile (7811) (2026-12-21 18-35-38)",
+    "version": "2026-12-21 18-35-38",
+    "date": "2026-12-21 18-35-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Audio CD",
+   "seed": "redump",
+   "date": "2026-12-21 18-35-38",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/Audio CD/Discs",
+    "target": "Other/Audio/Audio CD/Discs/Audio CD - Datfile (7811) (2026-12-21 18-35-38).dat"
+   }
+  },
+  {
+   "file": "BD-Video - Datfile (270) (2026-12-03 04-42-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "BD-Video",
+    "description": "BD-Video - Datfile (270) (2026-12-03 04-42-38)",
+    "version": "2026-12-03 04-42-38",
+    "date": "2026-12-03 04-42-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "BD-Video",
+   "seed": "redump",
+   "date": "2026-12-03 04-42-38",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/BD-Video/Discs",
+    "target": "Other/Video/BD-Video/Discs/BD-Video - Datfile (270) (2026-12-03 04-42-38).dat"
+   }
+  },
+  {
+   "file": "Bandai - Playdia Quick Interactive System - Datfile (38) (2026-10-23 10-18-56).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Bandai - Playdia Quick Interactive System",
+    "description": "Bandai - Playdia Quick Interactive System - Datfile (38) (2026-10-23 10-18-56)",
+    "version": "2026-10-23 10-18-56",
+    "date": "2026-10-23 10-18-56",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Bandai - Playdia Quick Interactive System",
+   "seed": "redump",
+   "date": "2026-10-23 10-18-56",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Bandai/Playdia Quick Interactive System",
+    "target": "Consoles/Bandai/Playdia Quick Interactive System/Bandai - Playdia Quick Interactive System - Datfile (38) (2026-10-23 10-18-56).dat"
+   }
+  },
+  {
+   "file": "Commodore - Amiga CD - Datfile (606) (2026-12-21 19-15-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Commodore - Amiga CD",
+    "description": "Commodore - Amiga CD - Datfile (606) (2026-12-21 19-15-38)",
+    "version": "2026-12-21 19-15-38",
+    "date": "2026-12-21 19-15-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Commodore - Amiga CD",
+   "seed": "redump",
+   "date": "2026-12-21 19-15-38",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Amiga CD",
+    "target": "Computer/Commodore/Amiga CD/Commodore - Amiga CD - Datfile (606) (2026-12-21 19-15-38).dat"
+   }
+  },
+  {
+   "file": "Commodore - Amiga CD32 - Datfile (208) (2026-12-21 19-25-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Commodore - Amiga CD32",
+    "description": "Commodore - Amiga CD32 - Datfile (208) (2026-12-21 19-25-38)",
+    "version": "2026-12-21 19-25-38",
+    "date": "2026-12-21 19-25-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Commodore - Amiga CD32",
+   "seed": "redump",
+   "date": "2026-12-21 19-25-38",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Amiga CD32",
+    "target": "Computer/Commodore/Amiga CD32/Commodore - Amiga CD32 - Datfile (208) (2026-12-21 19-25-38).dat"
+   }
+  },
+  {
+   "file": "Commodore - Amiga CDTV - Datfile (68) (2026-12-21 18-55-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Commodore - Amiga CDTV",
+    "description": "Commodore - Amiga CDTV - Datfile (68) (2026-12-21 18-55-38)",
+    "version": "2026-12-21 18-55-38",
+    "date": "2026-12-21 18-55-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Commodore - Amiga CDTV",
+   "seed": "redump",
+   "date": "2026-12-21 18-55-38",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Amiga CDTV",
+    "target": "Computer/Commodore/Amiga CDTV/Commodore - Amiga CDTV - Datfile (68) (2026-12-21 18-55-38).dat"
+   }
+  },
+  {
+   "file": "DVD-Video - Datfile (3747) (2026-12-20 16-05-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "DVD-Video",
+    "description": "DVD-Video - Datfile (3747) (2026-12-20 16-05-38)",
+    "version": "2026-12-20 16-05-38",
+    "date": "2026-12-20 16-05-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "DVD-Video",
+   "seed": "redump",
+   "date": "2026-12-20 16-05-38",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/DVD-Video/Discs",
+    "target": "Other/Video/DVD-Video/Discs/DVD-Video - Datfile (3747) (2026-12-20 16-05-38).dat"
+   }
+  },
+  {
+   "file": "Datel - PlayStation Cheat Device Updates - Datfile (34) (2026-10-23 10-18-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Datel - PlayStation Cheat Device Updates",
+    "description": "Datel - PlayStation Cheat Device Updates - Datfile (34) (2026-10-23 10-18-55)",
+    "version": "2026-10-23 10-18-55",
+    "date": "2026-10-23 10-18-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Datel - PlayStation Cheat Device Updates",
+   "seed": "redump",
+   "date": "2026-10-23 10-18-55",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation/Datel - PlayStation Cheat Device Updates",
+    "target": "Consoles/Sony/PlayStation/Datel - PlayStation Cheat Device Updates/Datel - PlayStation Cheat Device Updates - Datfile (34) (2026-10-23 10-18-55).dat"
+   }
+  },
+  {
+   "file": "Enhanced CD - Datfile (266) (2026-12-16 01-50-53).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Enhanced CD",
+    "description": "Enhanced CD - Datfile (266) (2026-12-16 01-50-53)",
+    "version": "2026-12-16 01-50-53",
+    "date": "2026-12-16 01-50-53",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Enhanced CD",
+   "seed": "redump",
+   "date": "2026-12-16 01-50-53",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/RCA/Enhanced CD",
+    "target": "Other/Video/RCA/Enhanced CD/Enhanced CD - Datfile (266) (2026-12-16 01-50-53).dat"
+   }
+  },
+  {
+   "file": "Fujitsu - FM Towns series - Datfile (949) (2026-11-29 17-50-28).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Fujitsu - FM Towns series",
+    "description": "Fujitsu - FM Towns series - Datfile (949) (2026-11-29 17-50-28)",
+    "version": "2026-11-29 17-50-28",
+    "date": "2026-11-29 17-50-28",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Fujitsu - FM Towns series",
+   "seed": "redump",
+   "date": "2026-11-29 17-50-28",
+   "version": null,
+   "expected": {
+    "path": "Computer/Fujitsu/FM-Towns/Discs",
+    "target": "Computer/Fujitsu/FM-Towns/Discs/Fujitsu - FM Towns series - Datfile (949) (2026-11-29 17-50-28).dat"
+   }
+  },
+  {
+   "file": "HD DVD-Video - Datfile (7) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "HD DVD-Video",
+    "description": "HD DVD-Video - Datfile (7) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "HD DVD-Video",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/HD DVD-Video/Discs",
+    "target": "Other/Video/HD DVD-Video/Discs/HD DVD-Video - Datfile (7) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Handheld - Apple - Newton - Datfile (1) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Apple - Newton",
+    "description": "Handheld - Apple - Newton - Datfile (1) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Apple - Newton",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Mobile/Apple/Newton",
+    "target": "Mobile/Apple/Newton/Handheld - Apple - Newton - Datfile (1) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "Handheld - Cybiko - Datfile (2) (2026-11-20 10-38-33).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Cybiko",
+    "description": "Handheld - Cybiko - Datfile (2) (2026-11-20 10-38-33)",
+    "version": "2026-11-20 10-38-33",
+    "date": "2026-11-20 10-38-33",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Cybiko",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-33",
+   "version": null,
+   "expected": {
+    "path": "Mobile/Cybiko/Cybiko",
+    "target": "Mobile/Cybiko/Cybiko/Handheld - Cybiko - Datfile (2) (2026-11-20 10-38-33).dat"
+   }
+  },
+  {
+   "file": "Handheld - Mattel - Fisher-Price iXL - Datfile (26) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Mattel - Fisher-Price iXL",
+    "description": "Handheld - Mattel - Fisher-Price iXL - Datfile (26) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Mattel - Fisher-Price iXL",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Mattel/Fisher-Price iXL",
+    "target": "Consoles/Mattel/Fisher-Price iXL/Handheld - Mattel - Fisher-Price iXL - Datfile (26) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Handheld - Microsoft - Pocket PC - Datfile (82) (2026-12-16 14-51-14).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Microsoft - Pocket PC",
+    "description": "Handheld - Microsoft - Pocket PC - Datfile (82) (2026-12-16 14-51-14)",
+    "version": "2026-12-16 14-51-14",
+    "date": "2026-12-16 14-51-14",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Microsoft - Pocket PC",
+   "seed": "redump",
+   "date": "2026-12-16 14-51-14",
+   "version": null,
+   "expected": {
+    "path": "Mobile/Microsoft/Pocket PC/Discs",
+    "target": "Mobile/Microsoft/Pocket PC/Discs/Handheld - Microsoft - Pocket PC - Datfile (82) (2026-12-16 14-51-14).dat"
+   }
+  },
+  {
+   "file": "Handheld - Palm OS - Datfile (162) (2026-12-16 14-30-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Palm OS",
+    "description": "Handheld - Palm OS - Datfile (162) (2026-12-16 14-30-51)",
+    "version": "2026-12-16 14-30-51",
+    "date": "2026-12-16 14-30-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Palm OS",
+   "seed": "redump",
+   "date": "2026-12-16 14-30-51",
+   "version": null,
+   "expected": {
+    "path": "Mobile/Palm/Palm OS/Discs",
+    "target": "Mobile/Palm/Palm OS/Discs/Handheld - Palm OS - Datfile (162) (2026-12-16 14-30-51).dat"
+   }
+  },
+  {
+   "file": "Handheld - Psion - Datfile (3) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Psion",
+    "description": "Handheld - Psion - Datfile (3) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Psion",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Mobile/Psion/Psion",
+    "target": "Mobile/Psion/Psion/Handheld - Psion - Datfile (3) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "Handheld - Sharp - Zaurus - Datfile (2) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Sharp - Zaurus",
+    "description": "Handheld - Sharp - Zaurus - Datfile (2) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Sharp - Zaurus",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Mobile/Sharp/Zaurus",
+    "target": "Mobile/Sharp/Zaurus/Handheld - Sharp - Zaurus - Datfile (2) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "Handheld - Symbian - Datfile (3) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Symbian",
+    "description": "Handheld - Symbian - Datfile (3) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Symbian",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Mobile/Nokia/Symbian/Discs",
+    "target": "Mobile/Nokia/Symbian/Discs/Handheld - Symbian - Datfile (3) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "Handheld - Texas Instruments - TI series - Datfile (7) (2026-12-17 19-50-45).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Handheld - Texas Instruments - TI series",
+    "description": "Handheld - Texas Instruments - TI series - Datfile (7) (2026-12-17 19-50-45)",
+    "version": "2026-12-17 19-50-45",
+    "date": "2026-12-17 19-50-45",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Handheld - Texas Instruments - TI series",
+   "seed": "redump",
+   "date": "2026-12-17 19-50-45",
+   "version": null,
+   "expected": {
+    "path": "Other/Calculator/Texas Instruments/TI series",
+    "target": "Other/Calculator/Texas Instruments/TI series/Handheld - Texas Instruments - TI series - Datfile (7) (2026-12-17 19-50-45).dat"
+   }
+  },
+  {
+   "file": "Hasbro - VideoNow - Datfile (34) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Hasbro - VideoNow",
+    "description": "Hasbro - VideoNow - Datfile (34) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Hasbro - VideoNow",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Hasbro/VideoNow",
+    "target": "Other/Video/Hasbro/VideoNow/Hasbro - VideoNow - Datfile (34) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Hasbro - VideoNow Color - Datfile (101) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Hasbro - VideoNow Color",
+    "description": "Hasbro - VideoNow Color - Datfile (101) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Hasbro - VideoNow Color",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Hasbro/VideoNow Color",
+    "target": "Other/Video/Hasbro/VideoNow Color/Hasbro - VideoNow Color - Datfile (101) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Hasbro - VideoNow Jr. - Datfile (7) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Hasbro - VideoNow Jr.",
+    "description": "Hasbro - VideoNow Jr. - Datfile (7) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Hasbro - VideoNow Jr.",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Hasbro/VideoNow Jr",
+    "target": "Other/Video/Hasbro/VideoNow Jr/Hasbro - VideoNow Jr. - Datfile (7) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Hasbro - VideoNow XP - Datfile (6) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Hasbro - VideoNow XP",
+    "description": "Hasbro - VideoNow XP - Datfile (6) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Hasbro - VideoNow XP",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Hasbro/VideoNow XP",
+    "target": "Other/Video/Hasbro/VideoNow XP/Hasbro - VideoNow XP - Datfile (6) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Hasbro - iON Educational Gaming System - Datfile (4) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Hasbro - iON Educational Gaming System",
+    "description": "Hasbro - iON Educational Gaming System - Datfile (4) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Hasbro - iON Educational Gaming System",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Hasbro/iON Educational Gaming System",
+    "target": "Consoles/Hasbro/iON Educational Gaming System/Hasbro - iON Educational Gaming System - Datfile (4) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "IBM - PC compatible - Datfile (62936) (2026-12-22 02-15-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "IBM - PC compatible",
+    "description": "IBM - PC compatible - Datfile (62936) (2026-12-22 02-15-38)",
+    "version": "2026-12-22 02-15-38",
+    "date": "2026-12-22 02-15-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "IBM - PC compatible",
+   "seed": "redump",
+   "date": "2026-12-22 02-15-38",
+   "version": null,
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Discs/Discs",
+    "target": "Computer/IBM/PC and Compatibles/Discs/Discs/IBM - PC compatible - Datfile (62936) (2026-12-22 02-15-38).dat"
+   }
+  },
+  {
+   "file": "MP3 Audio Disc - Datfile (50) (2026-12-16 18-40-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "MP3 Audio Disc",
+    "description": "MP3 Audio Disc - Datfile (50) (2026-12-16 18-40-51)",
+    "version": "2026-12-16 18-40-51",
+    "date": "2026-12-16 18-40-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "MP3 Audio Disc",
+   "seed": "redump",
+   "date": "2026-12-16 18-40-51",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/MP3 Audio Disc",
+    "target": "Other/Audio/MP3 Audio Disc/MP3 Audio Disc - Datfile (50) (2026-12-16 18-40-51).dat"
+   }
+  },
+  {
+   "file": "Mattel - HyperScan - Datfile (8) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Mattel - HyperScan",
+    "description": "Mattel - HyperScan - Datfile (8) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Mattel - HyperScan",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Mattel/HyperScan",
+    "target": "Consoles/Mattel/HyperScan/Mattel - HyperScan - Datfile (8) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "Memorex - Visual Information System - Datfile (72) (2026-10-23 10-19-01).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Memorex - Visual Information System",
+    "description": "Memorex - Visual Information System - Datfile (72) (2026-10-23 10-19-01)",
+    "version": "2026-10-23 10-19-01",
+    "date": "2026-10-23 10-19-01",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Memorex - Visual Information System",
+   "seed": "redump",
+   "date": "2026-10-23 10-19-01",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Memorex/Visual Information System",
+    "target": "Consoles/Memorex/Visual Information System/Memorex - Visual Information System - Datfile (72) (2026-10-23 10-19-01).dat"
+   }
+  },
+  {
+   "file": "Microsoft - Xbox - Datfile (2692) (2026-12-20 03-09-14).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Microsoft - Xbox",
+    "description": "Microsoft - Xbox - Datfile (2692) (2026-12-20 03-09-14)",
+    "version": "2026-12-20 03-09-14",
+    "date": "2026-12-20 03-09-14",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Microsoft - Xbox",
+   "seed": "redump",
+   "date": "2026-12-20 03-09-14",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Microsoft/Xbox/Discs",
+    "target": "Consoles/Microsoft/Xbox/Discs/Microsoft - Xbox - Datfile (2692) (2026-12-20 03-09-14).dat"
+   }
+  },
+  {
+   "file": "Microsoft - Xbox 360 - Datfile (3751) (2026-12-20 11-39-14).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Microsoft - Xbox 360",
+    "description": "Microsoft - Xbox 360 - Datfile (3751) (2026-12-20 11-39-14)",
+    "version": "2026-12-20 11-39-14",
+    "date": "2026-12-20 11-39-14",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Microsoft - Xbox 360",
+   "seed": "redump",
+   "date": "2026-12-20 11-39-14",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Microsoft/Xbox 360/Discs",
+    "target": "Consoles/Microsoft/Xbox 360/Discs/Microsoft - Xbox 360 - Datfile (3751) (2026-12-20 11-39-14).dat"
+   }
+  },
+  {
+   "file": "Microsoft - Xbox One - Datfile (1211) (2026-12-18 22-57-25).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Microsoft - Xbox One",
+    "description": "Microsoft - Xbox One - Datfile (1211) (2026-12-18 22-57-25)",
+    "version": "2026-12-18 22-57-25",
+    "date": "2026-12-18 22-57-25",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Microsoft - Xbox One",
+   "seed": "redump",
+   "date": "2026-12-18 22-57-25",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Microsoft/Xbox One",
+    "target": "Consoles/Microsoft/Xbox One/Microsoft - Xbox One - Datfile (1211) (2026-12-18 22-57-25).dat"
+   }
+  },
+  {
+   "file": "Microsoft - Xbox Series X - Datfile (166) (2026-12-16 21-51-11).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Microsoft - Xbox Series X",
+    "description": "Microsoft - Xbox Series X - Datfile (166) (2026-12-16 21-51-11)",
+    "version": "2026-12-16 21-51-11",
+    "date": "2026-12-16 21-51-11",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Microsoft - Xbox Series X",
+   "seed": "redump",
+   "date": "2026-12-16 21-51-11",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Microsoft/Xbox Series X",
+    "target": "Consoles/Microsoft/Xbox Series X/Microsoft - Xbox Series X - Datfile (166) (2026-12-16 21-51-11).dat"
+   }
+  },
+  {
+   "file": "NEC - PC Engine CD & TurboGrafx CD - Datfile (551) (2026-12-20 11-09-14).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "NEC - PC Engine CD & TurboGrafx CD",
+    "description": "NEC - PC Engine CD & TurboGrafx CD - Datfile (551) (2026-12-20 11-09-14)",
+    "version": "2026-12-20 11-09-14",
+    "date": "2026-12-20 11-09-14",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "NEC - PC Engine CD & TurboGrafx CD",
+   "seed": "redump",
+   "date": "2026-12-20 11-09-14",
+   "version": null,
+   "expected": {
+    "path": "Consoles/NEC/PC Engine CD & TurboGrafx CD/Discs",
+    "target": "Consoles/NEC/PC Engine CD & TurboGrafx CD/Discs/NEC - PC Engine CD & TurboGrafx CD - Datfile (551) (2026-12-20 11-09-14).dat"
+   }
+  },
+  {
+   "file": "NEC - PC-88 series - Datfile (4) (2026-10-23 10-18-15).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "NEC - PC-88 series",
+    "description": "NEC - PC-88 series - Datfile (4) (2026-10-23 10-18-15)",
+    "version": "2026-10-23 10-18-15",
+    "date": "2026-10-23 10-18-15",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "NEC - PC-88 series",
+   "seed": "redump",
+   "date": "2026-10-23 10-18-15",
+   "version": null,
+   "expected": {
+    "path": "Computer/NEC/PC-88 series/Discs",
+    "target": "Computer/NEC/PC-88 series/Discs/NEC - PC-88 series - Datfile (4) (2026-10-23 10-18-15).dat"
+   }
+  },
+  {
+   "file": "NEC - PC-98 series - Datfile (145) (2026-11-29 17-50-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "NEC - PC-98 series",
+    "description": "NEC - PC-98 series - Datfile (145) (2026-11-29 17-50-55)",
+    "version": "2026-11-29 17-50-55",
+    "date": "2026-11-29 17-50-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "NEC - PC-98 series",
+   "seed": "redump",
+   "date": "2026-11-29 17-50-55",
+   "version": null,
+   "expected": {
+    "path": "Computer/NEC/PC-98 series/Discs",
+    "target": "Computer/NEC/PC-98 series/Discs/NEC - PC-98 series - Datfile (145) (2026-11-29 17-50-55).dat"
+   }
+  },
+  {
+   "file": "NEC - PC-FX & PC-FXGA - Datfile (79) (2026-11-29 17-50-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "NEC - PC-FX & PC-FXGA",
+    "description": "NEC - PC-FX & PC-FXGA - Datfile (79) (2026-11-29 17-50-55)",
+    "version": "2026-11-29 17-50-55",
+    "date": "2026-11-29 17-50-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "NEC - PC-FX & PC-FXGA",
+   "seed": "redump",
+   "date": "2026-11-29 17-50-55",
+   "version": null,
+   "expected": {
+    "path": "Consoles/NEC/PC-FX & PC-FXGA",
+    "target": "Consoles/NEC/PC-FX & PC-FXGA/NEC - PC-FX & PC-FXGA - Datfile (79) (2026-11-29 17-50-55).dat"
+   }
+  },
+  {
+   "file": "Navisoft - Naviken - Datfile (11) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Navisoft - Naviken",
+    "description": "Navisoft - Naviken - Datfile (11) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Navisoft - Naviken",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Computer/Navisoft/Naviken",
+    "target": "Computer/Navisoft/Naviken/Navisoft - Naviken - Datfile (11) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "Nintendo - GameCube - Datfile (2022) (2026-12-20 22-35-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Nintendo - GameCube",
+    "description": "Nintendo - GameCube - Datfile (2022) (2026-12-20 22-35-38)",
+    "version": "2026-12-20 22-35-38",
+    "date": "2026-12-20 22-35-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Nintendo - GameCube",
+   "seed": "redump",
+   "date": "2026-12-20 22-35-38",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/GameCube/Discs",
+    "target": "Consoles/Nintendo/GameCube/Discs/Nintendo - GameCube - Datfile (2022) (2026-12-20 22-35-38).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Wii - Datfile (3783) (2026-12-16 20-20-54).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Nintendo - Wii",
+    "description": "Nintendo - Wii - Datfile (3783) (2026-12-16 20-20-54)",
+    "version": "2026-12-16 20-20-54",
+    "date": "2026-12-16 20-20-54",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Nintendo - Wii",
+   "seed": "redump",
+   "date": "2026-12-16 20-20-54",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii/Discs",
+    "target": "Consoles/Nintendo/Wii/Discs/Nintendo - Wii - Datfile (3783) (2026-12-16 20-20-54).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Wii U - Datfile (543) (2026-12-21 15-56-04).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Nintendo - Wii U",
+    "description": "Nintendo - Wii U - Datfile (543) (2026-12-21 15-56-04)",
+    "version": "2026-12-21 15-56-04",
+    "date": "2026-12-21 15-56-04",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Nintendo - Wii U",
+   "seed": "redump",
+   "date": "2026-12-21 15-56-04",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii U/Discs",
+    "target": "Consoles/Nintendo/Wii U/Discs/Nintendo - Wii U - Datfile (543) (2026-12-21 15-56-04).dat"
+   }
+  },
+  {
+   "file": "Panasonic - M2 - Datfile (1) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Panasonic - M2",
+    "description": "Panasonic - M2 - Datfile (1) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Panasonic - M2",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Panasonic/M2",
+    "target": "Consoles/Panasonic/M2/Panasonic - M2 - Datfile (1) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "Philips - CD-i - Datfile (2447) (2026-12-16 20-30-45).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Philips - CD-i",
+    "description": "Philips - CD-i - Datfile (2447) (2026-12-16 20-30-45)",
+    "version": "2026-12-16 20-30-45",
+    "date": "2026-12-16 20-30-45",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Philips - CD-i",
+   "seed": "redump",
+   "date": "2026-12-16 20-30-45",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Philips/CD-i/Discs",
+    "target": "Consoles/Philips/CD-i/Discs/Philips - CD-i - Datfile (2447) (2026-12-16 20-30-45).dat"
+   }
+  },
+  {
+   "file": "Photo CD - Datfile (323) (2026-12-21 01-45-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Photo CD",
+    "description": "Photo CD - Datfile (323) (2026-12-21 01-45-38)",
+    "version": "2026-12-21 01-45-38",
+    "date": "2026-12-21 01-45-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Photo CD",
+   "seed": "redump",
+   "date": "2026-12-21 01-45-38",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Photo CD",
+    "target": "Other/Video/Photo CD/Photo CD - Datfile (323) (2026-12-21 01-45-38).dat"
+   }
+  },
+  {
+   "file": "Playmaji - Polymega - Datfile (2) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Playmaji - Polymega",
+    "description": "Playmaji - Polymega - Datfile (2) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Playmaji - Polymega",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Playmaji/Polymega",
+    "target": "Consoles/Playmaji/Polymega/Playmaji - Polymega - Datfile (2) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "SGI - Indigo series - Datfile (1) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "SGI - Indigo series",
+    "description": "SGI - Indigo series - Datfile (1) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "SGI - Indigo series",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Computer/SGI/Indigo series",
+    "target": "Computer/SGI/Indigo series/SGI - Indigo series - Datfile (1) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "SNK - Neo Geo CD - Datfile (113) (2026-11-16 07-03-53).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "SNK - Neo Geo CD",
+    "description": "SNK - Neo Geo CD - Datfile (113) (2026-11-16 07-03-53)",
+    "version": "2026-11-16 07-03-53",
+    "date": "2026-11-16 07-03-53",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "SNK - Neo Geo CD",
+   "seed": "redump",
+   "date": "2026-11-16 07-03-53",
+   "version": null,
+   "expected": {
+    "path": "Consoles/SNK/Neo Geo CD",
+    "target": "Consoles/SNK/Neo Geo CD/SNK - Neo Geo CD - Datfile (113) (2026-11-16 07-03-53).dat"
+   }
+  },
+  {
+   "file": "Sega - Dreamcast - Datfile (1525) (2026-12-20 10-29-19).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sega - Dreamcast",
+    "description": "Sega - Dreamcast - Datfile (1525) (2026-12-20 10-29-19)",
+    "version": "2026-12-20 10-29-19",
+    "date": "2026-12-20 10-29-19",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sega - Dreamcast",
+   "seed": "redump",
+   "date": "2026-12-20 10-29-19",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Dreamcast/Discs",
+    "target": "Consoles/Sega/Dreamcast/Discs/Sega - Dreamcast - Datfile (1525) (2026-12-20 10-29-19).dat"
+   }
+  },
+  {
+   "file": "Sega - Mega CD & Sega CD - Datfile (549) (2026-12-20 14-35-43).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sega - Mega CD & Sega CD",
+    "description": "Sega - Mega CD & Sega CD - Datfile (549) (2026-12-20 14-35-43)",
+    "version": "2026-12-20 14-35-43",
+    "date": "2026-12-20 14-35-43",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sega - Mega CD & Sega CD",
+   "seed": "redump",
+   "date": "2026-12-20 14-35-43",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Mega CD & Sega CD/Discs",
+    "target": "Consoles/Sega/Mega CD & Sega CD/Discs/Sega - Mega CD & Sega CD - Datfile (549) (2026-12-20 14-35-43).dat"
+   }
+  },
+  {
+   "file": "Sega - Prologue 21 Multimedia Karaoke System - Datfile (30) (2026-10-23 10-18-56).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sega - Prologue 21 Multimedia Karaoke System",
+    "description": "Sega - Prologue 21 Multimedia Karaoke System - Datfile (30) (2026-10-23 10-18-56)",
+    "version": "2026-10-23 10-18-56",
+    "date": "2026-10-23 10-18-56",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sega - Prologue 21 Multimedia Karaoke System",
+   "seed": "redump",
+   "date": "2026-10-23 10-18-56",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Sega/Prologue 21 Multimedia Karaoke System",
+    "target": "Other/Video/Sega/Prologue 21 Multimedia Karaoke System/Sega - Prologue 21 Multimedia Karaoke System - Datfile (30) (2026-10-23 10-18-56).dat"
+   }
+  },
+  {
+   "file": "Sega - Saturn - Datfile (2466) (2026-12-20 14-36-08).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sega - Saturn",
+    "description": "Sega - Saturn - Datfile (2466) (2026-12-20 14-36-08)",
+    "version": "2026-12-20 14-36-08",
+    "date": "2026-12-20 14-36-08",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sega - Saturn",
+   "seed": "redump",
+   "date": "2026-12-20 14-36-08",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Saturn/Discs",
+    "target": "Consoles/Sega/Saturn/Discs/Sega - Saturn - Datfile (2466) (2026-12-20 14-36-08).dat"
+   }
+  },
+  {
+   "file": "Sharp - X68000 - Datfile (32) (2026-11-01 15-59-29).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sharp - X68000",
+    "description": "Sharp - X68000 - Datfile (32) (2026-11-01 15-59-29)",
+    "version": "2026-11-01 15-59-29",
+    "date": "2026-11-01 15-59-29",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sharp - X68000",
+   "seed": "redump",
+   "date": "2026-11-01 15-59-29",
+   "version": null,
+   "expected": {
+    "path": "Computer/Sharp/X68000/Discs",
+    "target": "Computer/Sharp/X68000/Discs/Sharp - X68000 - Datfile (32) (2026-11-01 15-59-29).dat"
+   }
+  },
+  {
+   "file": "Sony - Electronic Book - Datfile (4) (2026-10-23 10-18-56).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sony - Electronic Book",
+    "description": "Sony - Electronic Book - Datfile (4) (2026-10-23 10-18-56)",
+    "version": "2026-10-23 10-18-56",
+    "date": "2026-10-23 10-18-56",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - Electronic Book",
+   "seed": "redump",
+   "date": "2026-10-23 10-18-56",
+   "version": null,
+   "expected": {
+    "path": "Other/Book/Sony/Electronic Book",
+    "target": "Other/Book/Sony/Electronic Book/Sony - Electronic Book - Datfile (4) (2026-10-23 10-18-56).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation - Datfile (10992) (2026-12-21 19-15-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sony - PlayStation",
+    "description": "Sony - PlayStation - Datfile (10992) (2026-12-21 19-15-38)",
+    "version": "2026-12-21 19-15-38",
+    "date": "2026-12-21 19-15-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - PlayStation",
+   "seed": "redump",
+   "date": "2026-12-21 19-15-38",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation/Discs",
+    "target": "Consoles/Sony/PlayStation/Discs/Sony - PlayStation - Datfile (10992) (2026-12-21 19-15-38).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation 2 - Datfile (11866) (2026-12-20 23-35-38).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sony - PlayStation 2",
+    "description": "Sony - PlayStation 2 - Datfile (11866) (2026-12-20 23-35-38)",
+    "version": "2026-12-20 23-35-38",
+    "date": "2026-12-20 23-35-38",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - PlayStation 2",
+   "seed": "redump",
+   "date": "2026-12-20 23-35-38",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 2/Discs",
+    "target": "Consoles/Sony/PlayStation 2/Discs/Sony - PlayStation 2 - Datfile (11866) (2026-12-20 23-35-38).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation 3 - Datfile (4524) (2026-12-20 22-46-06).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sony - PlayStation 3",
+    "description": "Sony - PlayStation 3 - Datfile (4524) (2026-12-20 22-46-06)",
+    "version": "2026-12-20 22-46-06",
+    "date": "2026-12-20 22-46-06",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - PlayStation 3",
+   "seed": "redump",
+   "date": "2026-12-20 22-46-06",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 3/Discs",
+    "target": "Consoles/Sony/PlayStation 3/Discs/Sony - PlayStation 3 - Datfile (4524) (2026-12-20 22-46-06).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation 4 - Datfile (3763) (2026-12-21 19-26-03).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sony - PlayStation 4",
+    "description": "Sony - PlayStation 4 - Datfile (3763) (2026-12-21 19-26-03)",
+    "version": "2026-12-21 19-26-03",
+    "date": "2026-12-21 19-26-03",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - PlayStation 4",
+   "seed": "redump",
+   "date": "2026-12-21 19-26-03",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 4/Discs",
+    "target": "Consoles/Sony/PlayStation 4/Discs/Sony - PlayStation 4 - Datfile (3763) (2026-12-21 19-26-03).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation 5 - Datfile (608) (2026-12-21 15-56-04).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sony - PlayStation 5",
+    "description": "Sony - PlayStation 5 - Datfile (608) (2026-12-21 15-56-04)",
+    "version": "2026-12-21 15-56-04",
+    "date": "2026-12-21 15-56-04",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - PlayStation 5",
+   "seed": "redump",
+   "date": "2026-12-21 15-56-04",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 5/Discs",
+    "target": "Consoles/Sony/PlayStation 5/Discs/Sony - PlayStation 5 - Datfile (608) (2026-12-21 15-56-04).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation Portable - Datfile (3549) (2026-12-16 21-20-45).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sony - PlayStation Portable",
+    "description": "Sony - PlayStation Portable - Datfile (3549) (2026-12-16 21-20-45)",
+    "version": "2026-12-16 21-20-45",
+    "date": "2026-12-16 21-20-45",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - PlayStation Portable",
+   "seed": "redump",
+   "date": "2026-12-16 21-20-45",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Portable/Discs",
+    "target": "Consoles/Sony/PlayStation Portable/Discs/Sony - PlayStation Portable - Datfile (3549) (2026-12-16 21-20-45).dat"
+   }
+  },
+  {
+   "file": "Sun Microsystems - Ultra - Datfile (9) (2026-11-20 10-38-34).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Sun Microsystems - Ultra",
+    "description": "Sun Microsystems - Ultra - Datfile (9) (2026-11-20 10-38-34)",
+    "version": "2026-11-20 10-38-34",
+    "date": "2026-11-20 10-38-34",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Sun Microsystems - Ultra",
+   "seed": "redump",
+   "date": "2026-11-20 10-38-34",
+   "version": null,
+   "expected": {
+    "path": "Computer/Sun Microsystems/Ultra",
+    "target": "Computer/Sun Microsystems/Ultra/Sun Microsystems - Ultra - Datfile (9) (2026-11-20 10-38-34).dat"
+   }
+  },
+  {
+   "file": "Tomy - Kiss-Site - Datfile (30) (2026-10-23 10-16-51).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Tomy - Kiss-Site",
+    "description": "Tomy - Kiss-Site - Datfile (30) (2026-10-23 10-16-51)",
+    "version": "2026-10-23 10-16-51",
+    "date": "2026-10-23 10-16-51",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Tomy - Kiss-Site",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-51",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Tomy/Kiss-Site",
+    "target": "Other/Video/Tomy/Kiss-Site/Tomy - Kiss-Site - Datfile (30) (2026-10-23 10-16-51).dat"
+   }
+  },
+  {
+   "file": "VM Labs - Nuon - Datfile (11) (2026-10-23 10-16-55).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "VM Labs - Nuon",
+    "description": "VM Labs - Nuon - Datfile (11) (2026-10-23 10-16-55)",
+    "version": "2026-10-23 10-16-55",
+    "date": "2026-10-23 10-16-55",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "VM Labs - Nuon",
+   "seed": "redump",
+   "date": "2026-10-23 10-16-55",
+   "version": null,
+   "expected": {
+    "path": "Consoles/VM Labs/Nuon/Discs",
+    "target": "Consoles/VM Labs/Nuon/Discs/VM Labs - Nuon - Datfile (11) (2026-10-23 10-16-55).dat"
+   }
+  },
+  {
+   "file": "VTech - V.Flash & V.Smile Pro - Datfile (51) (2026-11-12 14-12-35).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "VTech - V.Flash & V.Smile Pro",
+    "description": "VTech - V.Flash & V.Smile Pro - Datfile (51) (2026-11-12 14-12-35)",
+    "version": "2026-11-12 14-12-35",
+    "date": "2026-11-12 14-12-35",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "VTech - V.Flash & V.Smile Pro",
+   "seed": "redump",
+   "date": "2026-11-12 14-12-35",
+   "version": null,
+   "expected": {
+    "path": "Consoles/VTech/V.Flash & V.Smile Pro",
+    "target": "Consoles/VTech/V.Flash & V.Smile Pro/VTech - V.Flash & V.Smile Pro - Datfile (51) (2026-11-12 14-12-35).dat"
+   }
+  },
+  {
+   "file": "Video CD - Datfile (629) (2026-12-21 15-06-02).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "Video CD",
+    "description": "Video CD - Datfile (629) (2026-12-21 15-06-02)",
+    "version": "2026-12-21 15-06-02",
+    "date": "2026-12-21 15-06-02",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "Video CD",
+   "seed": "redump",
+   "date": "2026-12-21 15-06-02",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Video CD",
+    "target": "Other/Video/Video CD/Video CD - Datfile (629) (2026-12-21 15-06-02).dat"
+   }
+  },
+  {
+   "file": "ZAPiT Games - Game Wave Family Entertainment System - Datfile (17) (2026-10-30 13-28-06).dat",
+   "kind": "file",
+   "class": "RedumpDat",
+   "header": {
+    "name": "ZAPiT Games - Game Wave Family Entertainment System",
+    "description": "ZAPiT Games - Game Wave Family Entertainment System - Datfile (17) (2026-10-30 13-28-06)",
+    "version": "2026-10-30 13-28-06",
+    "date": "2026-10-30 13-28-06",
+    "author": "redump.info",
+    "homepage": "redump.info",
+    "url": "https://redump.info/"
+   },
+   "name": "ZAPiT Games - Game Wave Family Entertainment System",
+   "seed": "redump",
+   "date": "2026-10-30 13-28-06",
+   "version": null,
+   "expected": {
+    "path": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/Discs",
+    "target": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/Discs/ZAPiT Games - Game Wave Family Entertainment System - Datfile (17) (2026-10-30 13-28-06).dat"
+   }
+  }
+ ]
+}
