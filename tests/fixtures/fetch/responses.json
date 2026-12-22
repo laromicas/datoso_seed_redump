@@ -1,0 +1,61 @@
+{
+ "seed": "redump",
+ "captured": "2026-12-22",
+ "notes": "The downloads page with five active links (two datfile, bios, cues, sbi); the downloads are rebuilt from local files, each DAT cut to its first games.",
+ "responses": [
+  {
+   "url": "https://redump.info/downloads/",
+   "status": 200,
+   "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+   },
+   "body": "files/downloads.html"
+  },
+  {
+   "url": "https://redump.info/bios/PSX",
+   "status": 200,
+   "headers": {
+    "Content-Disposition": "attachment; filename=\"Sony - PlayStation - BIOS Images (24) (2026-06-16).dat\"",
+    "Content-Type": "application/octet-stream",
+    "Last-Modified": "Sun, 20 Dec 2026 13:57:45 GMT"
+   },
+   "body": "files/Sony - PlayStation - BIOS Images (24) (2026-06-16).dat"
+  },
+  {
+   "url": "https://redump.info/cues/PSX",
+   "status": 200,
+   "headers": {
+    "Content-Disposition": "attachment; filename=\"Sony - PlayStation - Cuesheets (10992) (2026-12-21 19-15-38).zip\"",
+    "Content-Type": "application/zip"
+   },
+   "body": "files/Sony - PlayStation - Cuesheets (10992) (2026-12-21 19-15-38).zip"
+  },
+  {
+   "url": "https://redump.info/datfile/GC",
+   "status": 200,
+   "headers": {
+    "Content-Disposition": "attachment; filename=\"Nintendo - GameCube - Datfile (2022) (2026-12-20 22-35-38).zip\"",
+    "Content-Type": "application/zip"
+   },
+   "body": "files/Nintendo - GameCube - Datfile (2022) (2026-12-20 22-35-38).zip"
+  },
+  {
+   "url": "https://redump.info/datfile/PSX",
+   "status": 200,
+   "headers": {
+    "Content-Disposition": "attachment; filename=\"Sony - PlayStation - Datfile (10992) (2026-12-21 19-15-38).zip\"",
+    "Content-Type": "application/zip"
+   },
+   "body": "files/Sony - PlayStation - Datfile (10992) (2026-12-21 19-15-38).zip"
+  },
+  {
+   "url": "https://redump.info/sbi/PSX",
+   "status": 200,
+   "headers": {
+    "Content-Disposition": "attachment; filename=\"Sony - PlayStation - SBI Subchannels (235) (2026-12-21 19-15-38).zip\"",
+    "Content-Type": "application/zip"
+   },
+   "body": "files/Sony - PlayStation - SBI Subchannels (235) (2026-12-21 19-15-38).zip"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Sony - PlayStation - BIOS Images</name>
+		<description>Sony - PlayStation - BIOS Images (24) (2026-06-16)</description>
+		<category>Firmware</category>
+		<version>2026-06-16</version>
+		<date>2026-06-16</date>
+		<author>redump</author>
+		<homepage>https://redump.info/</homepage>
+		<url>https://redump.info/</url>
+	</header>
+	<machine name="ps-10j">
+		<description>SCPH-1000/DTL-H1000 (Version 1.0 J)</description>
+		<rom name="ps-10j.bin" size="524288" crc="3b601fc8" md5="239665b1a3dade1b5a52c06338011044" sha1="343883a7b555646da8cee54aadd2795b6e7dd070" />
+	</machine>
+	<machine name="ps-11j">
+		<description>SCPH-3000/DTL-H1000H (Version 1.1 01/22/95)</description>
+		<rom name="ps-11j.bin" size="524288" crc="3539def6" md5="849515939161e62f6b866f6853006780" sha1="b06f4a861f74270be819aa2a07db8d0563a7cc4e" />
+	</machine>
+	<machine name="ps-20a">
+		<description>SCPH-1001/DTL-H1001 (Version 2.0 05/07/95 A)</description>
+		<rom name="ps-20a.bin" size="524288" crc="55847d8c" md5="dc2b9bf8da62ec93e868cfd29f0d067d" sha1="649895efd79d14790eabb362e94eb0622093dfb9" />
+	</machine>
+	<machine name="ps-20e">
+		<description>SCPH-1002/DTL-H1002 (Version 2.0 05/10/95 E)</description>
+		<rom name="ps-20e.bin" size="524288" crc="9bb87c4b" md5="54847e693405ffeb0359c6287434cbef" sha1="20b98f3d80f11cbf5a7bfd0779b0e63760ecc62c" />
+	</machine>
+	<machine name="ps-21a">
+		<description>SCPH-1001/DTL-H1101 (Version 2.1 07/17/95 A)</description>
+		<rom name="ps-21a.bin" size="524288" crc="aff00f2f" md5="da27e8b6dab242d8f91a9b25d80c63b8" sha1="ca7af30b50d9756cbd764640126c454cff658479" />
+	</machine>
+</datafile>
