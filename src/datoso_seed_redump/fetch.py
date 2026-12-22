@@ -30,8 +30,9 @@ class MyHTMLParser(HTMLParser):
     """A custom HTML parser for parsing Redump HTML."""
 
     dats: dict | None = None
+    datfiles: dict | None = None  # system → {has serial,version: href}; chosen by resolve_datfiles()
     rootpath = MAIN_URL
-    types = TYPES
+    types = NEWTYPES
 
     def handle_starttag(self, tag: str, attrs: list) -> None:
         """Handle the start tag of an HTML element.
@@ -52,11 +53,24 @@ class MyHTMLParser(HTMLParser):
                     if 'bios' in href:
                         output = 'bios'
                     if output == 'datfile':
-                        if config.getboolean('REDUMP', 'SerialVersion', fallback=True) and 'serial,version' not in href:
-                            return
-                        if not config.getboolean('REDUMP', 'SerialVersion', fallback=True) and 'serial,version' in href:
-                            return
+                        self.add_datfile(hrefsplit[2] if len(hrefsplit) > 2 else href, href)  # noqa: PLR2004
+                        return
                     self.add_to_dats(output, self.rootpath+href)
+
+    def add_datfile(self, system: str, href: str) -> None:
+        """Keep each system's plain and serial,version links; resolve_datfiles() picks one when the page is read."""
+        if self.datfiles is None:
+            self.datfiles = {}
+        self.datfiles.setdefault(system, {})['serial,version' in href] = href
+
+    def resolve_datfiles(self) -> None:
+        """Per system, the serial,version DAT if REDUMP.SerialVersion and the page has it, else the other one.
+
+        redump.info dropped the serial,version links in 2026-10, so only the plain /datfile/<system> link is left.
+        """
+        serial = config.getboolean('REDUMP', 'SerialVersion', fallback=True)
+        for variants in (self.datfiles or {}).values():
+            self.add_to_dats('datfile', self.rootpath + variants.get(serial, variants.get(not serial)))
 
     def add_to_dats(self, folder: str, href: str) -> None:
         """Add a DAT file to the dats dictionary."""
@@ -86,6 +100,7 @@ def download_dats(folder_helper: Folders) -> None:
     logger.info('Parsing Redump HTML')
     parser = MyHTMLParser()
     parser.feed(str(redumphtml))
+    parser.resolve_datfiles()
     if not parser.dats:
         msg = f'No DAT links found on {DOWNLOAD_URL}; the page layout may have changed'
         raise SeedFetchError(msg)
