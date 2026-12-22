@@ -1,0 +1,126 @@
+{
+ "source": "bios",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Microsoft - Xbox - BIOS Images (9) (2026-06-16).dat",
+   "kind": "file",
+   "class": "RedumpBiosXmlDat",
+   "header": {
+    "name": "Microsoft - Xbox - BIOS Images",
+    "description": "Microsoft - Xbox - BIOS Images (9) (2026-06-16)",
+    "category": "Firmware",
+    "version": "2026-06-16",
+    "date": "2026-06-16",
+    "author": "redump",
+    "homepage": "https://redump.info/",
+    "url": "https://redump.info/"
+   },
+   "name": "Microsoft - Xbox - BIOS Images",
+   "seed": "redump",
+   "date": "2026-06-16",
+   "version": null,
+   "expected": {
+    "path": "Other/BIOS Images/Microsoft/Xbox",
+    "target": "Other/BIOS Images/Microsoft/Xbox/Microsoft - Xbox - BIOS Images (9) (2026-06-16).dat"
+   }
+  },
+  {
+   "file": "Nintendo - GameCube - BIOS Images (17) (2026-06-16).dat",
+   "kind": "file",
+   "class": "RedumpBiosXmlDat",
+   "header": {
+    "name": "Nintendo - GameCube - BIOS Images",
+    "description": "Nintendo - GameCube - BIOS Images (17) (2026-06-16)",
+    "category": "Firmware",
+    "version": "2026-06-16",
+    "date": "2026-06-16",
+    "author": "redump",
+    "homepage": "https://redump.info/",
+    "url": "https://redump.info/"
+   },
+   "name": "Nintendo - GameCube - BIOS Images",
+   "seed": "redump",
+   "date": "2026-06-16",
+   "version": null,
+   "expected": {
+    "path": "Other/BIOS Images/Nintendo/GameCube",
+    "target": "Other/BIOS Images/Nintendo/GameCube/Nintendo - GameCube - BIOS Images (17) (2026-06-16).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation - BIOS Images (24) (2026-06-16).dat",
+   "kind": "file",
+   "class": "RedumpBiosXmlDat",
+   "header": {
+    "name": "Sony - PlayStation - BIOS Images",
+    "description": "Sony - PlayStation - BIOS Images (24) (2026-06-16)",
+    "category": "Firmware",
+    "version": "2026-06-16",
+    "date": "2026-06-16",
+    "author": "redump",
+    "homepage": "https://redump.info/",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - PlayStation - BIOS Images",
+   "seed": "redump",
+   "date": "2026-06-16",
+   "version": null,
+   "expected": {
+    "path": "Other/BIOS Images/Sony/PlayStation",
+    "target": "Other/BIOS Images/Sony/PlayStation/Sony - PlayStation - BIOS Images (24) (2026-06-16).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation 2 - BIOS Datfile (180) (2026-11-27).dat",
+   "kind": "file",
+   "class": "RedumpBiosXmlDat",
+   "header": {
+    "name": "Sony - PlayStation 2 - BIOS Images",
+    "description": "Sony - PlayStation 2 - BIOS Images (180) (2026-11-27)",
+    "category": "Firmware",
+    "version": "2026-11-27",
+    "date": "2026-11-27",
+    "author": "redump",
+    "homepage": "https://redump.info/",
+    "url": "https://redump.info/"
+   },
+   "name": "Sony - PlayStation 2 - BIOS Images",
+   "seed": "redump",
+   "date": "2026-11-27",
+   "version": null,
+   "expected": {
+    "path": "Other/BIOS Images/Sony/PlayStation 2",
+    "target": "Other/BIOS Images/Sony/PlayStation 2/Sony - PlayStation 2 - BIOS Datfile (180) (2026-11-27).dat"
+   }
+  }
+ ]
+}
