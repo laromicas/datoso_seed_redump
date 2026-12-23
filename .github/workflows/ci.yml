@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
-      - name: Install (core from master until 2.0.0b3 is on PyPI; the other dependency floors resolve from PyPI)
+      - name: Install (datoso packages from master until 2.0.0b3 is on PyPI)
         run: |
           python -m pip install uv
           uv pip install --system "datoso @ git+https://github.com/laromicas/datoso@master" -e . ruff pytest
