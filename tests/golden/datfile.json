@@ -70,8 +70,8 @@
    "date": "2026-11-15 13-52-22",
    "version": null,
    "expected": {
-    "path": "Computer/Acorn/Archimedes & Risc PC/Discs",
-    "target": "Computer/Acorn/Archimedes & Risc PC/Discs/Acorn - Archimedes & Risc PC - Datfile (79) (2026-11-15 13-52-22).dat"
+    "path": "Computer/Acorn/Archimedes & Risc PC",
+    "target": "Computer/Acorn/Archimedes & Risc PC/Acorn - Archimedes & Risc PC - Datfile (79) (2026-11-15 13-52-22).dat"
    }
   },
   {
@@ -136,8 +136,8 @@
    "date": "2026-10-23 10-16-23",
    "version": null,
    "expected": {
-    "path": "Arcade/American Laser Games/3DO-based Arcade/Discs",
-    "target": "Arcade/American Laser Games/3DO-based Arcade/Discs/Arcade - American Laser Games - 3DO-based Arcade - Datfile (4) (2026-10-23 10-16-23).dat"
+    "path": "Arcade/American Laser Games/3DO-based Arcade",
+    "target": "Arcade/American Laser Games/3DO-based Arcade/Arcade - American Laser Games - 3DO-based Arcade - Datfile (4) (2026-10-23 10-16-23).dat"
    }
   },
   {
@@ -862,8 +862,8 @@
    "date": "2026-10-23 10-18-56",
    "version": null,
    "expected": {
-    "path": "Arcade/Sega/RingWide/Discs",
-    "target": "Arcade/Sega/RingWide/Discs/Arcade - Sega - RingWide - Datfile (9) (2026-10-23 10-18-56).dat"
+    "path": "Arcade/Sega/RingWide",
+    "target": "Arcade/Sega/RingWide/Arcade - Sega - RingWide - Datfile (9) (2026-10-23 10-18-56).dat"
    }
   },
   {
@@ -928,8 +928,8 @@
    "date": "2026-10-23 10-16-24",
    "version": null,
    "expected": {
-    "path": "Consoles/Atari/Jaguar CD/Discs",
-    "target": "Consoles/Atari/Jaguar CD/Discs/Atari - Jaguar CD Interactive Multimedia System - Datfile (40) (2026-10-23 10-16-24).dat"
+    "path": "Consoles/Atari/Jaguar CD",
+    "target": "Consoles/Atari/Jaguar CD/Atari - Jaguar CD Interactive Multimedia System - Datfile (40) (2026-10-23 10-16-24).dat"
    }
   },
   {
@@ -972,8 +972,8 @@
    "date": "2026-12-21 18-35-38",
    "version": null,
    "expected": {
-    "path": "Other/Audio/Audio CD/Discs",
-    "target": "Other/Audio/Audio CD/Discs/Audio CD - Datfile (7811) (2026-12-21 18-35-38).dat"
+    "path": "Other/Audio/Audio CD",
+    "target": "Other/Audio/Audio CD/Audio CD - Datfile (7811) (2026-12-21 18-35-38).dat"
    }
   },
   {
@@ -994,8 +994,8 @@
    "date": "2026-12-03 04-42-38",
    "version": null,
    "expected": {
-    "path": "Other/Video/BD-Video/Discs",
-    "target": "Other/Video/BD-Video/Discs/BD-Video - Datfile (270) (2026-12-03 04-42-38).dat"
+    "path": "Other/Video/BD-Video",
+    "target": "Other/Video/BD-Video/BD-Video - Datfile (270) (2026-12-03 04-42-38).dat"
    }
   },
   {
@@ -1104,8 +1104,8 @@
    "date": "2026-12-20 16-05-38",
    "version": null,
    "expected": {
-    "path": "Other/Video/DVD-Video/Discs",
-    "target": "Other/Video/DVD-Video/Discs/DVD-Video - Datfile (3747) (2026-12-20 16-05-38).dat"
+    "path": "Other/Video/DVD-Video",
+    "target": "Other/Video/DVD-Video/DVD-Video - Datfile (3747) (2026-12-20 16-05-38).dat"
    }
   },
   {
@@ -1192,8 +1192,8 @@
    "date": "2026-10-23 10-16-51",
    "version": null,
    "expected": {
-    "path": "Other/Video/HD DVD-Video/Discs",
-    "target": "Other/Video/HD DVD-Video/Discs/HD DVD-Video - Datfile (7) (2026-10-23 10-16-51).dat"
+    "path": "Other/Video/HD DVD-Video",
+    "target": "Other/Video/HD DVD-Video/HD DVD-Video - Datfile (7) (2026-10-23 10-16-51).dat"
    }
   },
   {
@@ -1522,8 +1522,8 @@
    "date": "2026-12-22 02-15-38",
    "version": null,
    "expected": {
-    "path": "Computer/IBM/PC and Compatibles/Discs/Discs",
-    "target": "Computer/IBM/PC and Compatibles/Discs/Discs/IBM - PC compatible - Datfile (62936) (2026-12-22 02-15-38).dat"
+    "path": "Computer/IBM/PC and Compatibles/Discs",
+    "target": "Computer/IBM/PC and Compatibles/Discs/IBM - PC compatible - Datfile (62936) (2026-12-22 02-15-38).dat"
    }
   },
   {
@@ -1654,8 +1654,8 @@
    "date": "2026-12-18 22-57-25",
    "version": null,
    "expected": {
-    "path": "Consoles/Microsoft/Xbox One",
-    "target": "Consoles/Microsoft/Xbox One/Microsoft - Xbox One - Datfile (1211) (2026-12-18 22-57-25).dat"
+    "path": "Consoles/Microsoft/Xbox One/Discs",
+    "target": "Consoles/Microsoft/Xbox One/Discs/Microsoft - Xbox One - Datfile (1211) (2026-12-18 22-57-25).dat"
    }
   },
   {
@@ -2072,8 +2072,8 @@
    "date": "2026-12-20 14-36-08",
    "version": null,
    "expected": {
-    "path": "Consoles/Sega/Saturn/Discs",
-    "target": "Consoles/Sega/Saturn/Discs/Sega - Saturn - Datfile (2466) (2026-12-20 14-36-08).dat"
+    "path": "Consoles/Sega/Saturn",
+    "target": "Consoles/Sega/Saturn/Sega - Saturn - Datfile (2466) (2026-12-20 14-36-08).dat"
    }
   },
   {
@@ -2380,8 +2380,8 @@
    "date": "2026-10-30 13-28-06",
    "version": null,
    "expected": {
-    "path": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/Discs",
-    "target": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/Discs/ZAPiT Games - Game Wave Family Entertainment System - Datfile (17) (2026-10-30 13-28-06).dat"
+    "path": "Consoles/ZAPiT Games/Game Wave Family Entertainment System",
+    "target": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/ZAPiT Games - Game Wave Family Entertainment System - Datfile (17) (2026-10-30 13-28-06).dat"
    }
   }
  ]
