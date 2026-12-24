@@ -1,4 +1,4 @@
-"""The 2.0 definition of the seed (datoso 2 uses it from phase 8 of the overhaul; until then the 1.x modules)."""
+"""The definition of the seed."""
 import re
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
@@ -25,7 +25,6 @@ SITE = 'https://redump.info'
 PAGE = f'{SITE}/downloads/'
 FOLDERS = ('datfile', 'cues', 'gdi', 'sbi', 'bios')
 ZIPPED = 'datfile'  # its DATs come in zips; the other folders keep the files as they come
-WORKERS = 10
 
 GROUP = re.compile(r'\(.*?\)')
 KINDS = ('BIOS Images (DoM Version)', 'Disc Keys', 'Disc Keys TXT', 'GDI Files', 'SBI Subchannels')
@@ -110,7 +109,7 @@ def fetch(ctx: FetchContext) -> None:
         except (DownloadError, SeedFetchError) as exc:
             errors.append((folder, exc))
     errors: list[tuple[str, Exception]] = []
-    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+    with ThreadPoolExecutor(max_workers=ctx.workers) as pool:
         list(pool.map(download, links, links.values()))
     for folder, error in errors:
         ctx.failed(folder, error, keep_new=True)
