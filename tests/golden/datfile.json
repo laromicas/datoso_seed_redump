@@ -48,8 +48,8 @@
    "date": "2026-11-25 23-19-10",
    "version": null,
    "expected": {
-    "path": "Consoles/Panasonic/3DO Interactive Multiplayer/Discs",
-    "target": "Consoles/Panasonic/3DO Interactive Multiplayer/Discs/3DO Interactive Multiplayer - Datfile (669) (2026-11-25 23-19-10).dat"
+    "path": "Consoles/Panasonic/3DO Interactive Multiplayer",
+    "target": "Consoles/Panasonic/3DO Interactive Multiplayer/3DO Interactive Multiplayer - Datfile (669) (2026-11-25 23-19-10).dat"
    }
   },
   {
@@ -730,8 +730,8 @@
    "date": "2026-11-16 00-13-57",
    "version": null,
    "expected": {
-    "path": "Arcade/Sega/Nu/Discs",
-    "target": "Arcade/Sega/Nu/Discs/Arcade - Sega - Nu - Datfile (35) (2026-11-16 00-13-57).dat"
+    "path": "Arcade/Sega/Nu",
+    "target": "Arcade/Sega/Nu/Arcade - Sega - Nu - Datfile (35) (2026-11-16 00-13-57).dat"
    }
   },
   {
@@ -972,8 +972,8 @@
    "date": "2026-12-21 18-35-38",
    "version": null,
    "expected": {
-    "path": "Other/Audio/Audio CD",
-    "target": "Other/Audio/Audio CD/Audio CD - Datfile (7811) (2026-12-21 18-35-38).dat"
+    "path": "Other/Audio/Audio CD/Discs",
+    "target": "Other/Audio/Audio CD/Discs/Audio CD - Datfile (7811) (2026-12-21 18-35-38).dat"
    }
   },
   {
@@ -1698,8 +1698,8 @@
    "date": "2026-12-20 11-09-14",
    "version": null,
    "expected": {
-    "path": "Consoles/NEC/PC Engine CD & TurboGrafx CD/Discs",
-    "target": "Consoles/NEC/PC Engine CD & TurboGrafx CD/Discs/NEC - PC Engine CD & TurboGrafx CD - Datfile (551) (2026-12-20 11-09-14).dat"
+    "path": "Consoles/NEC/PC Engine CD & TurboGrafx CD",
+    "target": "Consoles/NEC/PC Engine CD & TurboGrafx CD/NEC - PC Engine CD & TurboGrafx CD - Datfile (551) (2026-12-20 11-09-14).dat"
    }
   },
   {
@@ -1896,8 +1896,8 @@
    "date": "2026-12-16 20-30-45",
    "version": null,
    "expected": {
-    "path": "Consoles/Philips/CD-i/Discs",
-    "target": "Consoles/Philips/CD-i/Discs/Philips - CD-i - Datfile (2447) (2026-12-16 20-30-45).dat"
+    "path": "Consoles/Philips/CD-i",
+    "target": "Consoles/Philips/CD-i/Philips - CD-i - Datfile (2447) (2026-12-16 20-30-45).dat"
    }
   },
   {
