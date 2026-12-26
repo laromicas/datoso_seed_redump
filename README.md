@@ -23,6 +23,12 @@ pip install datoso_seed_redump
 
 ## Usage
 
+```bash
+datoso redump --fetch --process         # everything
+datoso redump -f -p -do datfile,bios    # only these parts: datfile, cues, gdi, sbi, bios
+datoso config --set REDUMP.download datfile,bios   # always
+```
+
 Check [Datoso](https://github.com/laromicas/datoso) for usage.
 
 

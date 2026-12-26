@@ -24,6 +24,7 @@ from datoso_seed_redump import __description__, __version__
 SITE = 'https://redump.info'
 PAGE = f'{SITE}/downloads/'
 FOLDERS = ('datfile', 'cues', 'gdi', 'sbi', 'bios')
+ALL = 'all'
 ZIPPED = 'datfile'  # its DATs come in zips; the other folders keep the files as they come
 
 GROUP = re.compile(r'\(.*?\)')
@@ -92,13 +93,24 @@ class LinksParser(HTMLParser):
 
 
 def fetch(ctx: FetchContext) -> None:
-    """Download every link of the downloads page."""
+    """Download the chosen links of the downloads page."""
+    names = {one.strip().lower() for one in (ctx.settings.get('download') or ALL).split(',')} - {''}
+    if unknown := names - {*FOLDERS, ALL}:
+        ctx.log.warning('redump has no %s; there is: %s', ', '.join(sorted(unknown)), ', '.join(FOLDERS))
+    chosen = FOLDERS if ALL in names else [folder for folder in FOLDERS if folder in names]
+    if not chosen:
+        msg = f'REDUMP.download has none of: {", ".join((*FOLDERS, ALL))}'
+        raise SeedFetchError(msg)
     page = LinksParser()
     page.feed(ctx.read(PAGE).decode('utf-8', 'replace'))
     links = page.result(serial=ctx.settings.boolean('SerialVersion', default=True))
     if not links:
         msg = f'No DAT links found on {PAGE}; the page layout may have changed'
         raise SeedFetchError(msg)
+    if ALL not in names:
+        links = {url: folder for url, folder in links.items() if folder in chosen}
+        for folder in chosen:
+            ctx.covered(folder)
 
     def download(url: str, folder: str) -> None:
         try:
@@ -132,6 +144,8 @@ SEED = SeedDefinition(
         {'name': 'Redump', 'priority': 50, 'source': 'datfile', 'rules': [BY_REDUMP]},
     ),
     options=(
+        SeedOption('-do', '--download', kind=list, choices=(*FOLDERS, ALL), config='download',
+                   help='What to download'),
         SeedOption('-dl', '--downloader', choices=('requests', 'wget', 'curl', 'aria2c'),
                    config='PrefferDownloadUtility', help='Select downloader utility'),
     ),
