@@ -75,3 +75,15 @@ def test_links():
     other = {f'{site}/datfile/PSX-bios': 'bios', f'{site}/cues/PSX': 'cues', f'{site}/datfile/GC': 'datfile'}
     assert page.result(serial=True) == {f'{site}/datfile/PSX/serial,version': 'datfile', **other}
     assert page.result(serial=False) == {f'{site}/datfile/PSX': 'datfile', **other}
+
+
+def test_only_the_chosen_parts(tmp_path):
+    def run(download):
+        return run_offline(SEED, FETCH, tmp_path, {('REDUMP', 'download'): download})
+    first = run('datfile, other')
+    assert {file.split('/')[0] for file in first.downloaded} == {'datfile'}
+    both = run('bios')
+    assert {file.split('/')[0] for file in both.downloaded} == {'datfile', 'bios'}
+    assert 'Missing' not in [str(one.action) for one in both.processed.results]
+    assert set(both.placed) > set(first.placed)
+    assert run('other').fetched.result == 'failed'
